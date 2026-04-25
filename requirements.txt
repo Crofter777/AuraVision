@@ -1,0 +1,19 @@
+# Core dependencies (installed successfully)
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# Face recognition (may require manual installation)
+# face_recognition>=1.3.0
+
+# Optional dependencies for enhanced functionality
+# cmake>=3.12.0  # Required for building dlib on some systems
+# dlib>=19.22.0  # Face recognition dependency
+
+# Note: face_recognition may fail to install on some systems due to dlib compilation issues.
+# The application will work in demo mode without face_recognition.
+# For full functionality, you may need to install face_recognition manually:
+# 1. Install system dependencies (XCode command line tools on macOS)
+# 2. Try: pip install face_recognition
+# 3. If that fails, consider using conda or precompiled wheels
