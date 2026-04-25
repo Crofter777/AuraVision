@@ -95,4 +95,4 @@ Contributions are welcome! Feel free to open an issue or submit a pull request f
 
 ---
 
-*Developed with ❤️ by [Your Name/Handle]*
+*Developed with ❤️ by Joshua Daniel*
